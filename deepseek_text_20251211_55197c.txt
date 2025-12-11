@@ -1,0 +1,5 @@
+icons/
+├── icon-192.png    ← 必须！iPhone主屏幕图标
+├── icon-512.png
+├── apple-touch-icon.png
+└── favicon.ico
