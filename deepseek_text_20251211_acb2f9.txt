@@ -1,0 +1,7 @@
+iPhone-Tetris/
+├── index.html          # 主页面 (PWA配置)
+├── style.css           # 触摸优化样式
+├── game.js             # 游戏逻辑 (触摸控制)
+├── manifest.json       # PWA清单
+├── service-worker.js   # 离线缓存
+└── icons/              # 应用图标 (iOS专用尺寸)
